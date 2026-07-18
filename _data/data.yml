@@ -55,7 +55,8 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      Proven Principal staff Software Engineer with 16 years of experience in developing innovative software solutions for enterprise-level applications at SAP. I have record of success across major cloud projects (SAP BTP Platform) including Next Gen Ariba Procurement Solutions (SAP Ariba Central Invoice Management, SAP Ariba Procurement Planning), and SAP Fiori. Proficient in technologies like SAP BTP (Cloud Foundry), SAP UI5, JavaScript, Node.js. Expertise in Al and Machine Learning, supported by over 140 hours of formal training at École Polytechnique Paris X since 2019, as well as SAP Business Al certifications and completion of the Al Developer Foundation Program. 
+      Proven Principal Software Engineer with 16 years of experience in developing innovative software solutions for enterprise-level applications at SAP. I have a record of success across major cloud projects (SAP BTP Platform) including Next Gen Ariba Procurement Solutions (SAP Ariba Central Invoice Management, SAP Ariba Procurement Planning), and SAP Fiori. Proficient in technologies like SAP BTP (Cloud Foundry), SAP UI5, JavaScript, Node.js. Expertise in AI and Machine Learning, supported by over 140 hours of formal training at École Polytechnique Paris X since 2019, as well as SAP Business AI certifications and completion of the AI Developer Foundation Program.
+      Inventor of the CIM AI knowledge platform — combining a self-hosted AI agent, MCP server, and automated knowledge ingestion pipeline that transforms the CIM codebase into a queryable intelligence layer for engineering teams. Winner of the SAP Innovation Award at DKOM Paris 2026.
 education:
     title: Education
     info:
@@ -85,6 +86,7 @@ experiences:
         details: |
           Design, develop, and operate scalable, secure, and reliable enterprise applications that drive business success in the Next Gen SAP Ariba Procurement Solutions:
             - delivery of high-quality, scalable, and secure cloud solutions (multi-tiered, and microservice architecture on the SAP BTP cloud platform).
+            - Inventor of the CIM AI knowledge platform: designed and built a self-hosted AI agent system using advanced AI techniques including agentic knowledge graphs with HNSW vector search, Louvain community detection, PageRank, and Cypher graph traversal (RAG over graph embeddings); an MCP server exposing the graph as a structured tool interface for LLM-based coding agents; LlamaIndex for orchestration; SAP AI Core and SAP AI SDK for model serving; and a fully automated multi-stage knowledge ingestion pipeline built with LangGraph and LangChain (AST parsing, entity extraction, embedding generation, graph construction) deployed on SAP BTP — transforming the CIM codebase into a queryable developer intelligence layer. Winner of the SAP Innovation Award at DKOM Paris 2026.
             - hands on: Technical planning , elaboration and implementation of proof of concepts, backlog sizing and implementation.
             - efficient coding, testing, and collaboration with cross-functional teams to continuously optimize application performance, security, and user experience.
             - Pair programming, vibe coding (github copilot), code reviews.
@@ -119,8 +121,15 @@ experiences:
 
 
 certifications:
-      title: Certifications
+      title: Certifications &amp; Awards
       list:
+        - name: SAP Innovation Award — DKOM Paris 2026
+          start: 2026
+          organization: SAP
+          details: |
+              - Awarded for inventing the CIM AI knowledge platform.
+              - Recognized for advancing developer productivity through agentic AI: a self-hosted AI agent, MCP server, and automated knowledge ingestion pipeline (LangGraph, LangChain, LlamaIndex) deployed on SAP BTP.
+              - Platform leverages agentic knowledge graphs with HNSW vector search, Louvain community detection, PageRank, and Cypher traversal to turn the CIM codebase into a queryable developer intelligence layer.
         - name: AI Developer Foundation Program
           start: 2025
           organization: SAP
@@ -167,6 +176,10 @@ projects:
     title: Projects
     intro: >
     assignments:
+      - title: CIM AI Knowledge Platform
+        link: "#"
+        tagline: "Invented and built a self-hosted agentic knowledge graph platform for the CIM engineering team. Combines an MCP server, a self-hosted AI agent, and a fully automated knowledge ingestion pipeline built with LangGraph and LangChain. Uses advanced AI techniques: HNSW vector search, Louvain community detection, PageRank, Cypher graph traversal, and RAG over graph embeddings — with LlamaIndex for orchestration and SAP AI Core / SAP AI SDK for model serving on SAP BTP. Winner of the SAP Innovation Award at DKOM Paris 2026."
+
       - title: SAP Ariba Central Invoice Management
         link: "#hook"
         tagline: "SAP Ariba Central Invoice Management on SAP BTP provides a unified solution for receiving and managing supplier invoices leveraging AI/OCR capabilities, with connection to different backend systems."
@@ -187,7 +200,7 @@ skills:
     toolset:
      - name : Software Development, Architecture, SAP Development, SAP BTP Cloud, DevOps
      - name : Agile, Scrum, Design Thinking, International Project Management, Pair Programming, Code Review
-     - name: AI & Machine Learning, Generative AI, SAP Business AI, AI Development, Data Science, Machine Learning Models, Ethical AI
+     - name: AI & Machine Learning, Generative AI, SAP Business AI, AI Development, Data Science, Machine Learning Models, Ethical AI, Agentic AI, Knowledge Graphs, RAG, LangGraph, LangChain, LlamaIndex, MCP (Model Context Protocol), HNSW, Graph Embeddings, SAP AI Core, SAP AI SDK
      - name: JavaScript, Node.js, SAP UI5, CI/CD, Jenkins, Mocha, Groovy, Gulp, Git, GitHub, GitHub Copilot, Dynatrace, Kibana
      - name : SAP Cloud (BTP), SAP CAP CDS (Cloud Programming Model), SAP HANA, SAP Fiori, SAP S/4HANA, SAP Ariba Central Invoice Management, SAP Ariba Procurement Planning, SAP Master Data, SAP MDI, SAP MDCS, SAP MDO, SAP DWC, SAP Personal Data Integration (RGPD/PDM)
      
