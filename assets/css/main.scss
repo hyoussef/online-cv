@@ -6,7 +6,10 @@
 
 
 // define variable with front matter
-{% if site.data.data.sidebar.position == 'left' %}
+{% if site.cv_theme == 'editorial' %}
+$resume-order: 2;
+$sidebar-order: 1;
+{% elsif site.data.data.sidebar.position == 'left' %}
 $resume-order: 2;
 $sidebar-order: 1;
 {% else %}
@@ -14,5 +17,12 @@ $resume-order: 1;
 $sidebar-order: 2;
 {% endif %}
 
+{% if site.cv_theme == 'editorial' %}
+@import "mixins";
+@import "themes/editorial/base";
+@import "themes/editorial/responsive";
+@import "themes/editorial/print";
+{% else %}
 @import "skins/{{ site.theme_skin | default: 'blue' }}"; // skin
-@import "default"; // main partials
+@import "default"; // classic theme
+{% endif %}

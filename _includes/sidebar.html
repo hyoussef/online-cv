@@ -1,8 +1,7 @@
 {% assign sidebar = site.data.data.sidebar %}
 <div class="sidebar-wrapper">
-
+  {% unless site.cv_theme == 'editorial' %}
   <div class="profile-container">
-
     {% if sidebar.avatar %}
     <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="profile picture" />
     {% endif %}
@@ -14,10 +13,14 @@
     {% if sidebar.tagline %}
     <h3 class="tagline">{{ sidebar.tagline }}</h3>
     {% endif %}
-
   </div><!--//profile-container-->
+  {% endunless %}
 
   {% include contact.html %}
+
+  {% if site.cv_theme == 'editorial' %}
+  {% include skills.html %}
+  {% endif %}
 
   {% if sidebar.education %}
     {% include education.html %}

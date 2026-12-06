@@ -9,19 +9,19 @@
 <html lang="en">
   <!--<![endif]-->
   {% include head.html %}
-  <style>
-    body {
-      padding: 0 !important;
-    }
-    .wrapper {
-      max-width: unset !important;
-    }
-  </style>
-  <body>
+  <body class="print-page theme-{{ site.cv_theme | default: 'classic' }}">
     <div class="wrapper">
-      {% include sidebar.html %}
+      {% if site.cv_theme == 'editorial' %}
+      {% include profile-header.html %}
 
+      <div class="resume-grid">
+        {% include sidebar.html %}
+        <main class="main-wrapper">{{ content }}</main>
+      </div>
+      {% else %}
+      {% include sidebar.html %}
       <div class="main-wrapper">{{ content }}</div>
+      {% endif %}
     </div>
     {% include scripts.html %}
   </body>

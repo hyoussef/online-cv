@@ -1,0 +1,62 @@
+/* The print route keeps the same editorial layout on a long paper preview. */
+.print-page {
+  background: #d9d9d9;
+
+  .wrapper {
+    width: 1040px;
+    max-width: 1040px;
+  }
+
+  .footer {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: 275.167mm 1200mm;
+    margin: 0;
+  }
+
+  html,
+  body,
+  .print-page {
+    width: 1040px;
+    min-width: 1040px;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+
+  .wrapper,
+  .print-page .wrapper {
+    width: 1040px;
+    max-width: 1040px;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 0;
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .profile-header,
+  .resume-grid,
+  .sidebar-wrapper,
+  .main-wrapper {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .profile-header,
+  .sidebar-wrapper,
+  .main-wrapper {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .remove-container.container-block,
+  footer {
+    display: none;
+  }
+}

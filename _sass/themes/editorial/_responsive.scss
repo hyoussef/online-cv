@@ -1,0 +1,95 @@
+@media (max-width: 767px) {
+  body {
+    padding: 0;
+    background: #fffdf9;
+  }
+
+  .wrapper {
+    background: #fffdf9;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .profile-header {
+    display: block;
+    margin-top: 0;
+  }
+
+  .portrait-panel {
+    padding: 34px 30px 14px;
+    background: #f8f0e7;
+  }
+
+  .avatar {
+    width: 148px;
+    height: 148px;
+  }
+
+  .identity-panel {
+    padding: 18px 30px 32px;
+    text-align: center;
+  }
+
+  .name {
+    font-size: 32px;
+    line-height: 1.08;
+  }
+
+  .tagline {
+    justify-content: center;
+    font-size: 12px;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .profile-summary {
+    max-width: 560px;
+    margin: 0 auto;
+    font-size: 12px;
+  }
+
+  .resume-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sidebar-wrapper,
+  .main-wrapper {
+    order: initial;
+  }
+
+  .sidebar-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 15px;
+
+    .container-block,
+    .skills-section {
+      padding: 20px 15px;
+    }
+  }
+
+  .main-wrapper {
+    padding: 38px 30px 44px;
+
+    .upper-row,
+    .second-upper-row {
+      display: block;
+    }
+
+    .time,
+    .cert-url {
+      display: block;
+      margin-top: 3px;
+      white-space: normal;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar-wrapper {
+    display: block;
+  }
+}

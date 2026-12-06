@@ -53,10 +53,11 @@ sidebar:
 
 
 career-profile:
-    title: Career Profile
+    title: Professional Summary
     summary: |
-      Proven Principal Software Engineer with 16 years of experience in developing innovative software solutions for enterprise-level applications at SAP. I have a record of success across major cloud projects (SAP BTP Platform) including Next Gen Ariba Procurement Solutions (SAP Ariba Central Invoice Management, SAP Ariba Procurement Planning), and SAP Fiori. Proficient in technologies like SAP BTP (Cloud Foundry), SAP UI5, JavaScript, Node.js. Expertise in AI and Machine Learning, supported by over 140 hours of formal training at École Polytechnique Paris X since 2019, as well as SAP Business AI certifications and completion of the AI Developer Foundation Program.
-      Inventor of the CIM AI knowledge platform — combining a self-hosted AI agent, MCP server, and automated knowledge ingestion pipeline that transforms the CIM codebase into a queryable intelligence layer for engineering teams. Winner of the SAP Innovation Award at DKOM Paris 2026.
+      Principal AI Engineer and technical leader with 17 years of experience designing and delivering enterprise software at SAP. Specialized in Generative AI, agentic AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), knowledge graphs, and secure cloud-native architecture.
+      Creator and lead architect of Ariba AI Knowledge, a source-grounded enterprise AI platform that transforms code, documentation, and domain knowledge into trusted engineering intelligence. Designed the end-to-end architecture, including resumable pipelines, ontology-guided LLM extraction, hybrid GraphRAG retrieval, AI agents, Model Context Protocol (MCP) tools, and SAP BTP integration. Winner of the SAP Innovation Award at DKOM Paris 2026.
+      Experienced in technical strategy, architecture standards, cross-functional collaboration, mentoring, proof-of-concept delivery, and production engineering for scalable enterprise AI systems.
 education:
     title: Education
     info:
@@ -78,46 +79,41 @@ education:
           Bachelor’s Degree and preparatory courses for nationwide competitive exams in engineering, Mathematics, Physics.
 
 experiences:
-    title: Experiences
+    title: Professional Experience
     info:
-      - role: Principal Software Engineer
+      - role: Principal Software Engineer | AI Platform Architect
         time: 2019 - Present
         company: SAP Ariba, Paris
         details: |
-          Design, develop, and operate scalable, secure, and reliable enterprise applications that drive business success in the Next Gen SAP Ariba Procurement Solutions:
-            - delivery of high-quality, scalable, and secure cloud solutions (multi-tiered, and microservice architecture on the SAP BTP cloud platform).
-            - Inventor of the CIM AI knowledge platform: designed and built a self-hosted AI agent system using advanced AI techniques including agentic knowledge graphs with HNSW vector search, Louvain community detection, PageRank, and Cypher graph traversal (RAG over graph embeddings); an MCP server exposing the graph as a structured tool interface for LLM-based coding agents; LlamaIndex for orchestration; SAP AI Core and SAP AI SDK for model serving; and a fully automated multi-stage knowledge ingestion pipeline built with LangGraph and LangChain (AST parsing, entity extraction, embedding generation, graph construction) deployed on SAP BTP — transforming the CIM codebase into a queryable developer intelligence layer. Winner of the SAP Innovation Award at DKOM Paris 2026.
-            - hands on: Technical planning , elaboration and implementation of proof of concepts, backlog sizing and implementation.
-            - efficient coding, testing, and collaboration with cross-functional teams to continuously optimize application performance, security, and user experience.
-            - Pair programming, vibe coding (github copilot), code reviews.
-            - Frontrunner in evaluating and adopting new technologies and tools (cursor, github copilot).
-            - Implemented DevOps practices using CICD, Deploy With Confidence DWC, pipelines, Dynatrace, splunk and Kibana.
-            - SAP Ariba Central Invoice Management (CIM): Automation of supplier invoice processing by AI/OCR, more than 10 scrum teams.
-            - Co-innovated SAP Ariba Procurement Planning (PP) with Volkswagen: co-innovation project including 3 internals scrum teams.
-            - Technologies Used: SAP Cloud (BTP), SAP CAP CDS (Cloud Programming Model), SAP HANA, SAP
-                            Fiori, SAP S/4HANA, SAP MDI, SAP MDCS, SAP MDO, SAP DWC, SAP Personal Data Integration (RGPD/PDM), Node.js, JavaScript, SAP UI5,
-                            CI/CD, DWC, Mocha, Gulp, Grunt, Git (enterprise), GitHub Copilot, Jenkins.
+          Lead architecture and hands-on engineering for AI-powered knowledge platforms and cloud-native enterprise solutions on SAP BTP:
+            - Created and architected Ariba AI Knowledge, transforming heterogeneous source code, configuration, documentation, and procurement knowledge into source-grounded intelligence for software development, incident triage, and root cause analysis.
+            - Designed production-oriented Generative AI and agentic AI architecture using LangGraph, LangChain, LlamaIndex, SAP AI Core, SAP AI SDK, and Model Context Protocol (MCP).
+            - Built resumable data ingestion and LLM orchestration workflows combining deterministic AST/CDS parsing, ontology-guided entity extraction, text embeddings, checkpointing, and vector caching; processed 33,000 source files at approximately 3.1 files per second.
+            - Engineered hybrid GraphRAG retrieval combining HNSW vector search, BM25 full-text search, Cypher/SPARQL graph traversal, Louvain community detection, and PageRank.
+            - Designed enterprise knowledge models with RDF, RDFS, OWL, R2RML, SKOS, SHACL validation, and PROV-O data lineage to improve explainability, traceability, and source verification.
+            - Delivered conversational AI agents and reusable MCP tool interfaces, integrating enterprise data and AI services on SAP BTP Cloud Foundry and SAP HANA.
+            - Established reusable AI engineering practices through a marketplace of coding skills and agents, test-driven development, strict linting, evaluation, and code review standards for AI-assisted software delivery.
+            - Provide technical leadership through architecture decisions, technology evaluation, mentoring, proof-of-concept delivery, backlog planning, and collaboration across international engineering teams.
+            - Delivered scalable and secure microservices with CI/CD, Jenkins, observability, Dynatrace, Splunk, and Kibana for SAP Ariba Central Invoice Management and SAP Ariba Procurement Planning.
+          Core technologies: Generative AI, LLMs, Agentic AI, RAG, GraphRAG, LangGraph, LangChain, LlamaIndex, MCP, SAP AI Core, SAP AI SDK, SAP BTP, SAP HANA, Node.js, JavaScript, RDF/OWL, SPARQL, Cypher, HNSW, BM25, CI/CD.
       - role: Senior Software Engineer
         time: 2013 - 2019
-        company: SAP - User Experience and design, Paris
+        company: SAP User Experience and Design, Paris
         details: |
-          Contributed to the development of SAP Fiori:
-            - Mentor teams on SAP UI5 and Fiori development.
-            - Engaged in task-force missions, providing support and guidance including trips to foreign locations.
-            - Practiced Agile methodologies, Scrum, collaborating with multiple teams.
-            - Worked on SAP BUILD.me, a low-code development solution.
-            - Main technologies: Javascript, Node, Angular, SAP UI5, mongo, gulp, git/github.
+          Contributed to the architecture and delivery of SAP Fiori and SAP BUILD.me enterprise user experience products:
+            - Mentored engineering teams on SAPUI5 and SAP Fiori architecture, development standards, and delivery practices.
+            - Supported international task-force engagements and collaborated across product, design, and engineering teams using Agile and Scrum.
+            - Developed cloud and low-code capabilities with JavaScript, Node.js, Angular, SAPUI5, MongoDB, Gulp, Git, and GitHub.
       - role: Software Engineer
         time: 2010 - 2012
-        company: SAP labs, Paris
+        company: SAP Labs, Paris
         details: |
-          Developed Business Planning and Consolidation 10 (BPC10) software for Enterprise Performance Management (EPM).
+          Developed SAP Business Planning and Consolidation 10 (BPC10), an enterprise performance management platform.
       - role: Junior Software Engineer
         time: 2009 - 2010
-        company: SAP labs, Sophia Antipolis / Mougins
+        company: SAP Labs, Sophia Antipolis / Mougins
         details: |
-          Built a non-regression test suite for the SAP Solution Manager product.
-            - Using technologies including ABAP, Web Dynpro, ABAP Workbench, SAP Solution Manager, and XML.
+          Built an automated regression test suite for SAP Solution Manager using ABAP, Web Dynpro, ABAP Workbench, and XML.
 
 
 certifications:
@@ -127,9 +123,8 @@ certifications:
           start: 2026
           organization: SAP
           details: |
-              - Awarded for inventing the CIM AI knowledge platform.
-              - Recognized for advancing developer productivity through agentic AI: a self-hosted AI agent, MCP server, and automated knowledge ingestion pipeline (LangGraph, LangChain, LlamaIndex) deployed on SAP BTP.
-              - Platform leverages agentic knowledge graphs with HNSW vector search, Louvain community detection, PageRank, and Cypher traversal to turn the CIM codebase into a queryable developer intelligence layer.
+              - Awarded for inventing Ariba AI Knowledge.
+              - Recognized for advancing developer productivity through a self-hosted AI agent, MCP server, and automated knowledge ingestion pipeline on SAP BTP.
         - name: AI Developer Foundation Program
           start: 2025
           organization: SAP
@@ -142,7 +137,7 @@ certifications:
         - name: SAP Certified - Integration Developer
           start: 2024
           organization: SAP
-          credentialurl: www.credly.com/badges/c4c1139e-656a-4f8b-ba71-8b6f01fa7aa8/public_url
+          credentialurl: https://www.credly.com/badges/c4c1139e-656a-4f8b-ba71-8b6f01fa7aa8/public_url
           credentialname: Credly 
           details: |
             Successfully completed the SAP Certified - Integration Developer program.
@@ -153,17 +148,16 @@ certifications:
           details: |
               - Understands key components of SAP Business AI strategy including Joule, AI Foundation, and Generative AI Hub.
               - Knowledgeable about ethical AI principles core to SAP's AI strategy and development practices.
-        - name: AI & Machine Learning Program
+        - name: Data Science Starter Program
           start: 2019
           end: 2020
-          organization: École Polytechnique X Executive Education
-          credentialurl: www.smartcertificate.com/SmartDiploma/Default.aspx?WybbYHUKwiOAW2RsQcJFBBu1TVZIFW%2fMSNNN9vekixl0UU2cUuDdVEKxrxVSrXQv#
+          organization: École Polytechnique Executive Education
+          credentialurl: https://www.smartcertificate.com/SmartDiploma/Default.aspx?WybbYHUKwiOAW2RsQcJFBBu1TVZIFW%2fMSNNN9vekixl0UU2cUuDdVEKxrxVSrXQv#
           credentialname: smartcertificate
           details: |
-              - Comprehensive program in Artificial Intelligence, Machine Learning, and Data Science (RS 1527).
-              - Data Science Starter Program with hands-on project experience.
+              - Completed the 140-hour Data Science Starter Program from November 2019 to June 2020.
+              - Earned the certification "Conduire un projet de science de données" (RS 1527), awarded in January 2021.
               - Developed a machine learning model for Permanent Magnet Motors temperature prediction.
-              - Completed more than 140 hours of intensive AI/ML training and coursework in early 2019.
         - name: SAP Development Expert Curriculum
           start: 2017
           end: 2018
@@ -173,20 +167,20 @@ certifications:
               - Software Engineering, Development Processes, Architecture Basics, Trends in Enterprise Software and SAP Technologies, Influencing without Authority.
 
 projects:
-    title: Projects
+    title: Selected AI &amp; Enterprise Projects
     intro: >
     assignments:
-      - title: CIM AI Knowledge Platform
+      - title: Ariba AI Knowledge
         link: "#"
-        tagline: "Invented and built a self-hosted agentic knowledge graph platform for the CIM engineering team. Combines an MCP server, a self-hosted AI agent, and a fully automated knowledge ingestion pipeline built with LangGraph and LangChain. Uses advanced AI techniques: HNSW vector search, Louvain community detection, PageRank, Cypher graph traversal, and RAG over graph embeddings — with LlamaIndex for orchestration and SAP AI Core / SAP AI SDK for model serving on SAP BTP. Winner of the SAP Innovation Award at DKOM Paris 2026."
+        tagline: "Enterprise Generative AI and knowledge platform linking source code, documentation, and procurement concepts. Combines resumable LangGraph ingestion, ontology-guided LLM extraction, RDF/OWL and SHACL, hybrid GraphRAG retrieval, source provenance, MCP tools, and conversational AI agents on SAP BTP. Winner of the SAP Innovation Award at DKOM Paris 2026."
 
       - title: SAP Ariba Central Invoice Management
         link: "#hook"
-        tagline: "SAP Ariba Central Invoice Management on SAP BTP provides a unified solution for receiving and managing supplier invoices leveraging AI/OCR capabilities, with connection to different backend systems."
+        tagline: "Enterprise cloud solution on SAP BTP for receiving and managing supplier invoices with AI/OCR automation and integration across heterogeneous backend systems."
 
       - title: SAP Ariba Procurement Planning
         link: "#"
-        tagline: "SAP Ariba Procurement Planning is a cloud-based solution that was designed to help you plan your procurement activities with regard to the time schedule, as well as the investment planning of items based on a central bill of material."
+        tagline: "Cloud-native procurement planning solution developed through Volkswagen co-innovation, supporting procurement schedules and investment planning based on a central bill of materials."
       - title: SAP Fiori  
         link: "#"
         tagline: Fiori is the the new SAP Paradigm to transform the SAP User Experience. Participated to the launch of SAP Fiori. The initial release of Fiori included 25 apps for various business functions such as self-service tasks.
@@ -195,12 +189,16 @@ projects:
         tagline: "Low-code templating tool for SAP Fiori apps. It allows users to create Fiori apps by dragging and dropping UI elements."
 
 skills:
-    title: Skills &amp; Proficiency
+    title: Core Competencies
 
     toolset:
-     - name : Software Development, Architecture, SAP Development, SAP BTP Cloud, DevOps
-     - name : Agile, Scrum, Design Thinking, International Project Management, Pair Programming, Code Review
-     - name: AI & Machine Learning, Generative AI, SAP Business AI, AI Development, Data Science, Machine Learning Models, Ethical AI, Agentic AI, Knowledge Graphs, RAG, LangGraph, LangChain, LlamaIndex, MCP (Model Context Protocol), HNSW, Graph Embeddings, SAP AI Core, SAP AI SDK
-     - name: JavaScript, Node.js, SAP UI5, CI/CD, Jenkins, Mocha, Groovy, Gulp, Git, GitHub, GitHub Copilot, Dynatrace, Kibana
-     - name : SAP Cloud (BTP), SAP CAP CDS (Cloud Programming Model), SAP HANA, SAP Fiori, SAP S/4HANA, SAP Ariba Central Invoice Management, SAP Ariba Procurement Planning, SAP Master Data, SAP MDI, SAP MDCS, SAP MDO, SAP DWC, SAP Personal Data Integration (RGPD/PDM)
+     - name: "AI Leadership: AI Architecture, Technical Strategy, Technology Roadmaps, Mentoring, Cross-functional Leadership, Proofs of Concept"
+     - name: "Generative AI: Large Language Models (LLMs), Agentic AI, AI Agents, Retrieval-Augmented Generation (RAG), GraphRAG, Prompt and Tool Orchestration"
+     - name: "AI Frameworks: LangGraph, LangChain, LlamaIndex, Model Context Protocol (MCP), SAP AI Core, SAP AI SDK"
+     - name: "Knowledge & Retrieval: Knowledge Graphs, Ontology Engineering, Text Embeddings, HNSW, BM25, Hybrid Search, Cypher, SPARQL"
+     - name: "Semantic Technologies: RDF, RDFS, OWL, R2RML, SKOS, SHACL, PROV-O, Source Provenance, Data Lineage"
+     - name: "AI Data Engineering: Ingestion Pipelines, AST/CDS Parsing, Incremental Processing, Checkpointing, Vector Caching, SAP HANA Optimization"
+     - name: "Cloud & Enterprise Architecture: SAP BTP, Cloud Foundry, SAP CAP, Microservices, REST APIs, SAP HANA, SAP S/4HANA, SAP Fiori"
+     - name: "Software & DevOps: JavaScript, Node.js, SAPUI5, CI/CD, Jenkins, Git, GitHub, TDD, Code Review, Dynatrace, Splunk, Kibana"
+     - name: "Delivery Methods: Agile, Scrum, Design Thinking, International Collaboration, Responsible AI, Secure and Scalable Systems"
      

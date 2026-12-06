@@ -1,0 +1,25 @@
+{% assign sidebar = site.data.data.sidebar %}
+{% assign career-profile = site.data.data.career-profile %}
+<header class="profile-header">
+  <div class="portrait-panel">
+    {% if sidebar.avatar %}
+    <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="Portrait of {{ sidebar.name }}" />
+    {% endif %}
+  </div>
+
+  <div class="identity-panel">
+    {% if sidebar.name %}
+    <h1 class="name">{{ sidebar.name }}</h1>
+    {% endif %}
+
+    {% if sidebar.tagline %}
+    <p class="tagline">{{ sidebar.tagline }}</p>
+    {% endif %}
+
+    {% if career-profile %}
+    <div class="profile-summary">
+      {{ career-profile.summary | markdownify }}
+    </div>
+    {% endif %}
+  </div>
+</header>

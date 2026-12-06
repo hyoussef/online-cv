@@ -7,13 +7,25 @@
 <!--[if !IE]><!--> <html lang="en"> <!--<![endif]-->
 {% include head.html %}
 
-<body>
+<body class="theme-{{ site.cv_theme | default: 'classic' }}">
   <div class="wrapper">
+    {% if site.cv_theme == 'editorial' %}
+    {% include profile-header.html %}
+
+    <div class="resume-grid">
+      {% include sidebar.html %}
+
+      <main class="main-wrapper">
+        {{ content }}
+      </main>
+    </div>
+    {% else %}
     {% include sidebar.html %}
 
     <div class="main-wrapper">
-        {{ content }}
+      {{ content }}
     </div>
+    {% endif %}
   </div>
 
   {% include footer.html %}
