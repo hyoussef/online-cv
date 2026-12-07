@@ -55,6 +55,10 @@
     print-color-adjust: exact;
   }
 
+  .avatar {
+    filter: saturate(0.82) contrast(1.04) brightness(1.02) sepia(0.05);
+  }
+
   .remove-container.container-block,
   footer {
     display: none;

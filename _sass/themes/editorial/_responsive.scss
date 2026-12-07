@@ -20,9 +20,14 @@
     background: #f8f0e7;
   }
 
-  .avatar {
-    width: 148px;
-    height: 148px;
+  .portrait-frame {
+    width: 154px;
+    height: 154px;
+    padding: 5px;
+
+    &::after {
+      inset: 5px;
+    }
   }
 
   .identity-panel {

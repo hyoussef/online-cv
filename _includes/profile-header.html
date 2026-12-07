@@ -3,7 +3,9 @@
 <header class="profile-header">
   <div class="portrait-panel">
     {% if sidebar.avatar %}
-    <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="Portrait of {{ sidebar.name }}" />
+    <div class="portrait-frame">
+      <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="Portrait of {{ sidebar.name }}" />
+    </div>
     {% endif %}
   </div>
 
