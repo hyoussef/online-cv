@@ -48,6 +48,12 @@ education:
   title: Education
   info:
 
+    - degree: Managing a Data Science Project (RS 1527)
+      university: École Polytechnique Executive Education
+      time: 2019 - 2020
+      details: |
+        Completed the 140-hour Data Science Starter Program. Earned the certification "Conduire un projet de science de données" (RS 1527), awarded in January 2021.
+
     - degree: MSc in Computer Science
       university: Université Nice Sophia Antipolis
       time: 2008 - 2009
@@ -60,11 +66,11 @@ education:
       details: |
         Engineering Degree in Computer Science.
 
-    - degree: BSc in Applied Mathematics and Physics
+    - degree: First-Cycle University Diploma in Mathematics and Physics (DEUPC)
       university: IPEIN
       time: 2003 - 2005
       details: |
-        Preparatory program in Mathematics and Physics leading to nationwide engineering entrance examinations.
+        Two-year university preparatory program in Mathematics and Physics leading to nationwide engineering entrance examinations.
 
 experiences:
   title: Professional Experience
@@ -152,7 +158,7 @@ certifications:
           details: |
               - Understands key components of SAP Business AI strategy including Joule, AI Foundation, and Generative AI Hub.
               - Knowledgeable about ethical AI principles core to SAP's AI strategy and development practices.
-        - name: Data Science Starter Program
+        - name: Managing a Data Science Project (RS 1527)
           start: 2019
           end: 2020
           organization: École Polytechnique Executive Education

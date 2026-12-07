@@ -18,15 +18,16 @@
 
   {% include contact.html %}
 
-  {% if site.cv_theme == 'editorial' %}
-  {% include skills.html %}
-  {% endif %}
-
   {% if sidebar.education %}
     {% include education.html %}
   {% endif %}
 
   {% include language.html %}
+
+  {% if site.cv_theme == 'editorial' %}
+  {% include skills.html %}
+  {% endif %}
+
   {% include interests.html %}
 
   {% if sidebar.about %}
