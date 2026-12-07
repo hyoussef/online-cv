@@ -1,0 +1,164 @@
+$ats-ink: #1f2933;
+$ats-muted: #52606d;
+$ats-rule: #cbd2d9;
+$ats-accent: #173f5f;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px;
+  background: #eef1f4;
+  color: $ats-ink;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+}
+
+a {
+  color: $ats-accent;
+  text-decoration: none;
+}
+
+p {
+  margin: 0 0 8px;
+}
+
+.wrapper {
+  width: 210mm;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 16mm 17mm;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(31, 41, 51, 0.12);
+}
+
+.ats-header {
+  padding-bottom: 14px;
+  border-bottom: 2px solid $ats-accent;
+}
+
+.ats-name {
+  margin: 0;
+  color: $ats-ink;
+  font-size: 25pt;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.ats-title {
+  margin: 5px 0 10px;
+  color: $ats-accent;
+  font-size: 13pt;
+  font-weight: 700;
+}
+
+.ats-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: $ats-muted;
+  font-size: 9.5pt;
+  font-style: normal;
+}
+
+.main-wrapper {
+  padding-top: 18px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  margin: 0 0 9px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid $ats-rule;
+  color: $ats-accent;
+  font-size: 12pt;
+  line-height: 1.25;
+  text-transform: uppercase;
+
+  .fa-stack {
+    display: none;
+  }
+}
+
+.summary,
+.details,
+.intro,
+.project-tagline {
+  color: $ats-ink;
+}
+
+.item {
+  margin-bottom: 14px;
+  break-inside: avoid;
+}
+
+.upper-row,
+.second-upper-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.job-title,
+.degree,
+.cert-title,
+.project-title {
+  margin: 0;
+  color: $ats-ink;
+  font-size: 10.5pt;
+  font-weight: 700;
+}
+
+.time {
+  flex: 0 0 auto;
+  color: $ats-muted;
+  font-size: 9.5pt;
+  font-weight: 700;
+}
+
+.company,
+.university,
+.cert-org {
+  margin: 2px 0 6px;
+  color: $ats-muted;
+  font-size: 9.5pt;
+  font-style: italic;
+}
+
+.details ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+.details li {
+  margin-bottom: 4px;
+}
+
+.projects-section .item {
+  break-inside: auto;
+}
+
+.skills-section .item {
+  margin-bottom: 5px;
+}
+
+.level-title {
+  margin: 0;
+  font-size: 10pt;
+  font-weight: 400;
+}
+
+.ats-languages-section p {
+  margin: 0;
+}
+
+.footer {
+  display: none;
+}

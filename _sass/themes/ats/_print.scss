@@ -1,0 +1,97 @@
+@media print {
+  @page {
+    size: 210mm 297mm;
+    margin: 10mm 12mm;
+  }
+
+  body,
+  .print-page {
+    padding: 0;
+    background: #fff;
+    font-size: 8.5pt;
+    line-height: 1.22;
+  }
+
+  .wrapper,
+  .print-page .wrapper {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .section {
+    margin-bottom: 7px;
+  }
+
+  .ats-header,
+  .section-title {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .item {
+    margin-bottom: 5px;
+  }
+
+  .experiences-section .item,
+  .projects-section .item {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .details li,
+  .educations-section .item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .main-wrapper {
+    padding-top: 9px;
+  }
+
+  .section-title {
+    margin-bottom: 4px;
+    padding-bottom: 2px;
+  }
+
+  .ats-header {
+    padding-bottom: 9px;
+  }
+
+  .ats-name {
+    font-size: 22pt;
+  }
+
+  .ats-title {
+    margin: 3px 0 6px;
+    font-size: 11.5pt;
+  }
+
+  p {
+    margin-bottom: 4px;
+  }
+
+  .details ul {
+    margin-top: 3px;
+  }
+
+  .details li {
+    margin-bottom: 2px;
+  }
+
+  .company,
+  .university,
+  .cert-org {
+    margin: 1px 0 3px;
+  }
+
+  .skills-section .item {
+    margin-bottom: 2px;
+  }
+
+  .footer {
+    display: none;
+  }
+}

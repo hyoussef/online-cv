@@ -7,9 +7,11 @@ permalink: /print
 {% include career-profile.html %}
 {% endunless %}
 
-{% unless site.data.data.sidebar.education %}
+{% if site.cv_theme == 'ats' %}
+  {% include skills.html %}
+{% elsif site.data.data.sidebar.education == false %}
   {% include education.html %}
-{% endunless %}
+{% endif %}
 
 {% include experiences.html %}
 
@@ -21,6 +23,9 @@ permalink: /print
 
 {% include publications.html %}
 
-{% unless site.cv_theme == 'editorial' %}
+{% if site.cv_theme == 'ats' %}
+  {% include education.html %}
+  {% include ats-languages.html %}
+{% elsif site.cv_theme != 'editorial' %}
 {% include skills.html %}
-{% endunless %}
+{% endif %}

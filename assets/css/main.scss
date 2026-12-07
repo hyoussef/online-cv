@@ -6,7 +6,7 @@
 
 
 // define variable with front matter
-{% if site.cv_theme == 'editorial' %}
+{% if site.cv_theme == 'editorial' or site.cv_theme == 'ats' %}
 $resume-order: 2;
 $sidebar-order: 1;
 {% elsif site.data.data.sidebar.position == 'left' %}
@@ -22,6 +22,10 @@ $sidebar-order: 2;
 @import "themes/editorial/base";
 @import "themes/editorial/responsive";
 @import "themes/editorial/print";
+{% elsif site.cv_theme == 'ats' %}
+@import "themes/ats/base";
+@import "themes/ats/responsive";
+@import "themes/ats/print";
 {% else %}
 @import "skins/{{ site.theme_skin | default: 'blue' }}"; // skin
 @import "default"; // classic theme

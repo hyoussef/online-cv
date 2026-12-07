@@ -10,7 +10,7 @@ url: 'https://hyoussef.github.io/online-cv/'
 
 description: Principal AI Engineer and AI Engineering Lead specializing in Generative AI, agentic AI, LLMs, GraphRAG, knowledge graphs, and enterprise AI platforms.
 # CV layout theme. Restart the build or server after changing it.
-cv_theme: editorial # editorial classic
+cv_theme: editorial # editorial ats classic
 # Color skin used by the classic theme.
 theme_skin: blue # blue turquoise green berry orange ceramic
 chrome_mobile_color: #use hex colors (ex:#1976d2) or leave empty if you don't want a color for chrome mobile searchbar

@@ -1,0 +1,22 @@
+@media (max-width: 767px) {
+  body {
+    padding: 0;
+    background: #fff;
+  }
+
+  .wrapper {
+    width: 100%;
+    padding: 28px 22px;
+    box-shadow: none;
+  }
+
+  .upper-row,
+  .second-upper-row {
+    display: block;
+  }
+
+  .time {
+    display: block;
+    margin-top: 2px;
+  }
+}

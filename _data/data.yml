@@ -1,120 +1,124 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
-
 sidebar:
-    position: right # position of the sidebar : left or right
-    about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
+  position: right
+  about: false
+  education: true
 
-    # Profile information
-    name: Houssem YOUSSEF
-    tagline: Principal Software Engineer
-    avatar: cv_2.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  name: Houssem YOUSSEF
+  tagline: Principal AI Engineer | AI Engineering Lead
+  avatar: cv_2.png
 
-    # Sidebar links
-    email: youssef.houssem@gmail.com
-    phone:  +33(0) 6 33192445
-    timezone: GMT+1
-    citizenship: French
-    website:  www.credly.com/users/houssem-youssef #do not add http://
-    linkedin: yhoussem
-    xing: # add your nickname without 'xing.com/profile/'
-    github: hyoussef
-    telegram: # add your nickname without '@' sign
-    gitlab:
-    bitbucket:
-    twitter: 
-    stack-overflow: # Number/Username, e.g. 123456/alandoe
-    codewars:
-    goodreads: # Number-Username, e.g. 123456-alandoe
-    pdf: https://hyoussef.github.io/online-cv/hyoussef-online-cv.pdf
+  email: youssef.houssem@gmail.com
+  phone: "+33(0) 6 33192445"
+  timezone: GMT+1
+  citizenship: French
 
-    languages:
-      title: Languages
-      info:
-        - idiom: English
-          level: fluent
+  website: www.credly.com/users/houssem-youssef
+  linkedin: yhoussem
+  github: hyoussef
 
-        - idiom: French
-          level: fluent
+  pdf: https://hyoussef.github.io/online-cv/hyoussef-online-cv.pdf
 
-        - idiom: Arabic
-          level: native
+  languages:
+    title: Languages
+    info:
+      - idiom: English
+        level: Fluent
 
-    interests:
-      title: Interests
-      info:
-        - item: gardening
-          link:
+      - idiom: French
+        level: Fluent
 
-        - item: trekking
-          link:
+      - idiom: Arabic
+        level: Native
 
+  interests:
+    title: Interests
+    info:
+      - item: Gardening
+
+      - item: Trekking
 
 career-profile:
-    title: Professional Summary
-    summary: |
-      Principal AI Engineer and technical leader with 17 years of experience designing and delivering enterprise software at SAP. Specialized in Generative AI, agentic AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), knowledge graphs, and secure cloud-native architecture.
-      Creator and lead architect of Ariba AI Knowledge, a source-grounded enterprise AI platform that transforms code, documentation, and domain knowledge into trusted engineering intelligence. Designed the end-to-end architecture, including resumable pipelines, ontology-guided LLM extraction, hybrid GraphRAG retrieval, AI agents, Model Context Protocol (MCP) tools, and SAP BTP integration. Winner of the SAP Innovation Award at DKOM Paris 2026.
-      Experienced in technical strategy, architecture standards, cross-functional collaboration, mentoring, proof-of-concept delivery, and production engineering for scalable enterprise AI systems.
+  title: Professional Summary
+  summary: |
+    Principal AI Engineer and Enterprise Architect with 17+ years of experience delivering enterprise software at SAP. Specialized in Generative AI, Large Language Models (LLMs), Agentic AI, Retrieval-Augmented Generation (RAG), GraphRAG, knowledge graphs, and cloud-native architecture.
+
+    Inventor and lead architect of Ariba AI Knowledge, an SAP Innovation Award-winning enterprise AI platform that transforms source code, documentation, and domain knowledge into trusted engineering intelligence. Combines hands-on engineering with AI architecture, technical strategy, mentoring, cross-functional leadership, and production delivery on SAP BTP.
+
 education:
-    title: Education
-    info:
-      - degree: MSc in Computer Science
-        university: Université Nice Sophia Antipolis
-        time: 2008-2009
-        details: |
-          Master in Data Bases and Systems Integrations
-      - degree: Engineer's Degree in Computer Sciences
-        university: ENSI
-        time: 2005-2008
-        details: |
-          Computer Sciences Engineering Degree.
-          
-      - degree: BSc in Applied Mathematics and Physics
-        university: IPEIN
-        time: 2003 - 2005
-        details: |
-          Bachelor’s Degree and preparatory courses for nationwide competitive exams in engineering, Mathematics, Physics.
+  title: Education
+  info:
+
+    - degree: MSc in Computer Science
+      university: Université Nice Sophia Antipolis
+      time: 2008 - 2009
+      details: |
+        Master's Degree in Databases and Systems Integration.
+
+    - degree: Engineer's Degree in Computer Science
+      university: ENSI
+      time: 2005 - 2008
+      details: |
+        Engineering Degree in Computer Science.
+
+    - degree: BSc in Applied Mathematics and Physics
+      university: IPEIN
+      time: 2003 - 2005
+      details: |
+        Preparatory program in Mathematics and Physics leading to nationwide engineering entrance examinations.
 
 experiences:
-    title: Professional Experience
-    info:
-      - role: Principal Software Engineer | AI Platform Architect
-        time: 2019 - Present
-        company: SAP Ariba, Paris
-        details: |
-          Lead architecture and hands-on engineering for AI-powered knowledge platforms and cloud-native enterprise solutions on SAP BTP:
-            - Created and architected Ariba AI Knowledge, transforming heterogeneous source code, configuration, documentation, and procurement knowledge into source-grounded intelligence for software development, incident triage, and root cause analysis.
-            - Designed production-oriented Generative AI and agentic AI architecture using LangGraph, LangChain, LlamaIndex, SAP AI Core, SAP AI SDK, and Model Context Protocol (MCP).
-            - Built resumable data ingestion and LLM orchestration workflows combining deterministic AST/CDS parsing, ontology-guided entity extraction, text embeddings, checkpointing, and vector caching; processed 33,000 source files at approximately 3.1 files per second.
-            - Engineered hybrid GraphRAG retrieval combining HNSW vector search, BM25 full-text search, Cypher/SPARQL graph traversal, Louvain community detection, and PageRank.
-            - Designed enterprise knowledge models with RDF, RDFS, OWL, R2RML, SKOS, SHACL validation, and PROV-O data lineage to improve explainability, traceability, and source verification.
-            - Delivered conversational AI agents and reusable MCP tool interfaces, integrating enterprise data and AI services on SAP BTP Cloud Foundry and SAP HANA.
-            - Established reusable AI engineering practices through a marketplace of coding skills and agents, test-driven development, strict linting, evaluation, and code review standards for AI-assisted software delivery.
-            - Provide technical leadership through architecture decisions, technology evaluation, mentoring, proof-of-concept delivery, backlog planning, and collaboration across international engineering teams.
-            - Delivered scalable and secure microservices with CI/CD, Jenkins, observability, Dynatrace, Splunk, and Kibana for SAP Ariba Central Invoice Management and SAP Ariba Procurement Planning.
-          Core technologies: Generative AI, LLMs, Agentic AI, RAG, GraphRAG, LangGraph, LangChain, LlamaIndex, MCP, SAP AI Core, SAP AI SDK, SAP BTP, SAP HANA, Node.js, JavaScript, RDF/OWL, SPARQL, Cypher, HNSW, BM25, CI/CD.
-      - role: Senior Software Engineer
-        time: 2013 - 2019
-        company: SAP User Experience and Design, Paris
-        details: |
-          Contributed to the architecture and delivery of SAP Fiori and SAP BUILD.me enterprise user experience products:
-            - Mentored engineering teams on SAPUI5 and SAP Fiori architecture, development standards, and delivery practices.
-            - Supported international task-force engagements and collaborated across product, design, and engineering teams using Agile and Scrum.
-            - Developed cloud and low-code capabilities with JavaScript, Node.js, Angular, SAPUI5, MongoDB, Gulp, Git, and GitHub.
-      - role: Software Engineer
-        time: 2010 - 2012
-        company: SAP Labs, Paris
-        details: |
-          Developed SAP Business Planning and Consolidation 10 (BPC10), an enterprise performance management platform.
-      - role: Junior Software Engineer
-        time: 2009 - 2010
-        company: SAP Labs, Sophia Antipolis / Mougins
-        details: |
-          Built an automated regression test suite for SAP Solution Manager using ABAP, Web Dynpro, ABAP Workbench, and XML.
+  title: Professional Experience
+  info:
 
+    - role: Principal Software Engineer | AI Platform Architect
+      time: 2019 - Present
+      company: SAP Ariba, Paris
+      details: |
+        Lead AI architecture and hands-on engineering across strategic SAP Ariba products, including enterprise AI platforms, invoice automation, and procurement planning solutions on SAP BTP.
+
+          - Invented and architected Ariba AI Knowledge, an enterprise AI platform transforming software repositories, documentation, configuration assets, and procurement knowledge into trusted, source-grounded engineering intelligence.
+
+          - Designed production-oriented Generative AI and Agentic AI capabilities using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), GraphRAG, LangGraph, LangChain, LlamaIndex, SAP AI Core, SAP AI SDK, and Model Context Protocol (MCP).
+
+          - Built resilient ingestion and LLM orchestration pipelines combining deterministic parsing, ontology-guided extraction, embeddings, checkpointing, vector caching, and incremental processing across more than 33,000 source files.
+
+          - Designed semantic knowledge models using RDF, RDFS, OWL, SKOS, SHACL, R2RML, and PROV-O to improve knowledge quality, explainability, traceability, and source verification.
+
+          - Engineered hybrid retrieval using text embeddings, HNSW vector search, BM25 full-text search, and Cypher/SPARQL graph traversal.
+
+          - Defined AI architecture patterns and engineering standards; mentored engineers and led proof-of-concept initiatives from evaluation through production adoption.
+
+          - Collaborated with product management, customers, architects, and globally distributed engineering teams to translate complex business requirements into scalable enterprise capabilities.
+
+          - Contributed to SAP Ariba Central Invoice Management and SAP Ariba Procurement Planning, delivering secure microservices, AI/OCR automation, workflow orchestration, and integration across heterogeneous ERP landscapes.
+
+          - Delivered cloud-native services using SAP BTP, SAP HANA, Cloud Foundry, CI/CD, Jenkins, Dynatrace, Splunk, and Kibana.
+
+    - role: Senior Software Engineer
+      time: 2013 - 2019
+      company: SAP User Experience and Design, Paris
+      details: |
+        Contributed to the architecture and delivery of SAP Fiori and SAP BUILD.me, supporting SAP's strategic transformation of the enterprise user experience.
+
+          - Mentored engineering teams on SAPUI5, SAP Fiori architecture, development standards, and delivery practices.
+
+          - Participated in international task-force initiatives across product, design, and engineering organizations.
+
+          - Delivered cloud, low-code, and user-experience capabilities using JavaScript, Node.js, Angular, SAPUI5, MongoDB, Git, and GitHub.
+
+          - Contributed to the adoption and evolution of SAP Fiori, helping establish modern UX and application development practices across enterprise applications.
+
+    - role: Software Engineer
+      time: 2010 - 2012
+      company: SAP Labs, Paris
+      details: |
+        Developed SAP Business Planning and Consolidation (BPC10), an enterprise performance management platform supporting planning, budgeting, forecasting, and consolidation processes.
+
+    - role: Junior Software Engineer
+      time: 2009 - 2010
+      company: SAP Labs, Sophia Antipolis / Mougins
+      details: |
+        Developed automated regression testing solutions for SAP Solution Manager using ABAP, Web Dynpro, ABAP Workbench, and XML technologies.
 
 certifications:
       title: Certifications &amp; Awards
@@ -167,38 +171,74 @@ certifications:
               - Software Engineering, Development Processes, Architecture Basics, Trends in Enterprise Software and SAP Technologies, Influencing without Authority.
 
 projects:
-    title: Selected AI &amp; Enterprise Projects
-    intro: >
-    assignments:
-      - title: Ariba AI Knowledge
-        link: "#"
-        tagline: "Enterprise Generative AI and knowledge platform linking source code, documentation, and procurement concepts. Combines resumable LangGraph ingestion, ontology-guided LLM extraction, RDF/OWL and SHACL, hybrid GraphRAG retrieval, source provenance, MCP tools, and conversational AI agents on SAP BTP. Winner of the SAP Innovation Award at DKOM Paris 2026."
+  title: Selected SAP & AI Projects
 
-      - title: SAP Ariba Central Invoice Management
-        link: "#hook"
-        tagline: "Enterprise cloud solution on SAP BTP for receiving and managing supplier invoices with AI/OCR automation and integration across heterogeneous backend systems."
+  assignments:
 
-      - title: SAP Ariba Procurement Planning
-        link: "#"
-        tagline: "Cloud-native procurement planning solution developed through Volkswagen co-innovation, supporting procurement schedules and investment planning based on a central bill of materials."
-      - title: SAP Fiori  
-        link: "#"
-        tagline: Fiori is the the new SAP Paradigm to transform the SAP User Experience. Participated to the launch of SAP Fiori. The initial release of Fiori included 25 apps for various business functions such as self-service tasks.
-      - title: SAP BUILD.me
-        link: "#"
-        tagline: "Low-code templating tool for SAP Fiori apps. It allows users to create Fiori apps by dragging and dropping UI elements."
+    - title: Ariba AI Knowledge
+      link: "#"
+      tagline: >
+        SAP Innovation Award-winning enterprise knowledge platform combining Knowledge Graphs,
+        GraphRAG, semantic technologies, source provenance, Agentic AI, and MCP integrations
+        to provide trusted engineering intelligence from software repositories, documents,
+        and procurement knowledge.
+
+    - title: SAP Ariba Central Invoice Management
+      link: "#"
+      tagline: >
+        Enterprise cloud solution on SAP BTP supporting supplier invoice reception,
+        OCR automation, workflow orchestration, and integration across heterogeneous ERP systems.
+
+    - title: SAP Ariba Procurement Planning
+      link: "#"
+      tagline: >
+        Strategic procurement planning application supporting procurement scheduling,
+        investment planning, and bill-of-material management.
+
+    - title: SAP Fiori
+      link: "#"
+      tagline: >
+        Strategic SAP user experience initiative that transformed enterprise application UX.
+        Contributed to delivery, adoption, and engineering standards.
+
+    - title: SAP BUILD.me
+      link: "#"
+      tagline: >
+        Low-code platform enabling rapid creation of SAP Fiori applications through visual
+        composition and reusable templates.
+
+    - title: SAP Business Planning & Consolidation (BPC10)
+      link: "#"
+      tagline: >
+        Enterprise performance management solution supporting planning, budgeting,
+        forecasting, and financial consolidation.
+
+    - title: SAP Solution Manager
+      link: "#"
+      tagline: >
+        Delivered automated testing capabilities that improved quality assurance
+        and product reliability.
 
 skills:
-    title: Core Competencies
+  title: Core Competencies
+  toolset:
 
-    toolset:
-     - name: "AI Leadership: AI Architecture, Technical Strategy, Technology Roadmaps, Mentoring, Cross-functional Leadership, Proofs of Concept"
-     - name: "Generative AI: Large Language Models (LLMs), Agentic AI, AI Agents, Retrieval-Augmented Generation (RAG), GraphRAG, Prompt and Tool Orchestration"
-     - name: "AI Frameworks: LangGraph, LangChain, LlamaIndex, Model Context Protocol (MCP), SAP AI Core, SAP AI SDK"
-     - name: "Knowledge & Retrieval: Knowledge Graphs, Ontology Engineering, Text Embeddings, HNSW, BM25, Hybrid Search, Cypher, SPARQL"
-     - name: "Semantic Technologies: RDF, RDFS, OWL, R2RML, SKOS, SHACL, PROV-O, Source Provenance, Data Lineage"
-     - name: "AI Data Engineering: Ingestion Pipelines, AST/CDS Parsing, Incremental Processing, Checkpointing, Vector Caching, SAP HANA Optimization"
-     - name: "Cloud & Enterprise Architecture: SAP BTP, Cloud Foundry, SAP CAP, Microservices, REST APIs, SAP HANA, SAP S/4HANA, SAP Fiori"
-     - name: "Software & DevOps: JavaScript, Node.js, SAPUI5, CI/CD, Jenkins, Git, GitHub, TDD, Code Review, Dynatrace, Splunk, Kibana"
-     - name: "Delivery Methods: Agile, Scrum, Design Thinking, International Collaboration, Responsible AI, Secure and Scalable Systems"
-     
+    - name: "AI Leadership: AI Architecture, Technical Strategy, Technology Roadmaps, Technical Leadership, Mentoring, Cross-functional Collaboration"
+
+    - name: "Enterprise Software Development: Product Engineering, Cloud-Native Systems, Microservices, Performance, Scalability"
+
+    - name: "Generative AI & Knowledge Systems: Large Language Models (LLMs), Agentic AI, AI Agents, Retrieval-Augmented Generation (RAG), GraphRAG, Model Context Protocol (MCP), Prompt and Tool Orchestration"
+
+    - name: "AI Frameworks: LangGraph, LangChain, LlamaIndex, SAP AI Core, SAP AI SDK"
+
+    - name: "Knowledge Graphs & Semantics: RDF, RDFS, OWL, R2RML, SKOS, SHACL, PROV-O, Ontology Engineering, Data Lineage"
+
+    - name: "Retrieval & Search: Hybrid Search, Text Embeddings, HNSW, BM25, SPARQL, Cypher"
+
+    - name: "SAP Technologies: SAP BTP, SAP CAP, Cloud Foundry, SAP HANA, SAP S/4HANA, SAPUI5, SAP Fiori"
+
+    - name: "Software Engineering: JavaScript, Node.js, CI/CD, Jenkins, Git, GitHub, Test-Driven Development"
+
+    - name: "Observability & Operations: Dynatrace, Splunk, Kibana, Monitoring, Production Engineering"
+
+    - name: "Delivery Methods: Agile, Scrum, Design Thinking, Responsible AI, AI Governance, International Collaboration"

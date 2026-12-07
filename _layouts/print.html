@@ -11,7 +11,10 @@
   {% include head.html %}
   <body class="print-page theme-{{ site.cv_theme | default: 'classic' }}">
     <div class="wrapper">
-      {% if site.cv_theme == 'editorial' %}
+      {% if site.cv_theme == 'ats' %}
+      {% include ats-header.html %}
+      <main class="main-wrapper">{{ content }}</main>
+      {% elsif site.cv_theme == 'editorial' %}
       {% include profile-header.html %}
 
       <div class="resume-grid">

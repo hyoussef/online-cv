@@ -1,0 +1,13 @@
+{% assign sidebar = site.data.data.sidebar %}
+<header class="ats-header">
+  <h1 class="ats-name">{{ sidebar.name }}</h1>
+  <p class="ats-title">{{ sidebar.tagline }}</p>
+
+  <address class="ats-contact">
+    <a href="mailto:{{ sidebar.email }}">{{ sidebar.email }}</a>
+    <span>{{ sidebar.phone }}</span>
+    <span>Paris, France</span>
+    <a href="https://linkedin.com/in/{{ sidebar.linkedin }}">linkedin.com/in/{{ sidebar.linkedin }}</a>
+    <a href="https://github.com/{{ sidebar.github }}">github.com/{{ sidebar.github }}</a>
+  </address>
+</header>

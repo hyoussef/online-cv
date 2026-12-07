@@ -1,10 +1,12 @@
 {% assign certifications = site.data.data.certifications %} {% if certifications %}
 <section class="section certifications-section">
   <h2 class="section-title">
+    {% unless site.cv_theme == 'ats' %}
     <span class="fa-stack fa-xs">
       <i class="fas fa-circle fa-stack-2x"></i>
       <i class="fas fa-graduation-cap fa-stack-1x fa-inverse"></i>
     </span>
+    {% endunless %}
     {{ certifications.title }}
   </h2>
 

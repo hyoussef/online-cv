@@ -1,0 +1,11 @@
+{% assign languages = site.data.data.sidebar.languages %}
+{% if languages %}
+<section class="section ats-languages-section">
+  <h2 class="section-title">{{ languages.title }}</h2>
+  <p>
+    {% for language in languages.info %}
+      <strong>{{ language.idiom }}</strong> ({{ language.level }}){% unless forloop.last %} · {% endunless %}
+    {% endfor %}
+  </p>
+</section>
+{% endif %}

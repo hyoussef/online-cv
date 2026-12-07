@@ -53,10 +53,12 @@ before publishing; historical PDF exports are separate snapshots.
 Select the layout in `_config.yml` and restart Jekyll after changing it:
 
 ```yaml
-cv_theme: editorial # editorial or classic
+cv_theme: editorial # editorial, ats, or classic
 ```
 
 - `editorial` uses the warm two-column layout in `_sass/themes/editorial/`.
+- `ats` uses a single-column layout with plain-text contact details, no photo
+  or icons, and a standard A4 printable version for recruitment platforms.
 - `classic` uses the original Orbit layout in `_sass/`; its color is selected
   separately with `theme_skin`.
 
