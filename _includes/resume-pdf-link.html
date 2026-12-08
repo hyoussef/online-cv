@@ -1,0 +1,9 @@
+{% comment %}
+  Parameters (all optional): url, label, filename.
+  Defaults to the current theme's printable page and sidebar.pdf filename.
+{% endcomment %}
+{% assign pdf_url = include.url | default: '/print' %}
+{% assign pdf_label = include.label | default: 'Resume PDF' %}
+{% assign pdf_filename = include.filename | default: sidebar.pdf | split: '/' | last | escape %}
+<a href="{{ pdf_url | relative_url }}" data-resume-pdf data-pdf-filename="{{ pdf_filename }}">{{ pdf_label }}</a>
+<span data-pdf-status role="status" aria-live="polite"></span>

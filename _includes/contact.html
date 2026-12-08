@@ -93,7 +93,10 @@
 
     {% if sidebar.pdf %}
     <li class="pdf"><i class="fas fa-file-pdf"></i>
-      <a href="{{ sidebar.pdf }}" target="_blank">Resume PDF</a>
+      {% include resume-pdf-link.html %}
+    </li>
+    <li class="pdf"><i class="fas fa-robot"></i>
+      {% include resume-pdf-link.html url='/ats' label='ATS-friendly PDF' filename='hyoussef-online-cv-ats.pdf' %}
     </li>
     {% endif %}
 

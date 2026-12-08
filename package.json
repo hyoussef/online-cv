@@ -1,0 +1,17 @@
+{
+  "name": "online-cv-pdf-export",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:pdf": "esbuild scripts/pdf-engine.js --bundle --minify --format=esm --legal-comments=linked --outfile=assets/js/pdf-engine.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "html-to-pdfmake": "2.6.0",
+    "pdfmake": "0.3.16"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.65.2"
+  }
+}

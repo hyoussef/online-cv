@@ -1,0 +1,15 @@
+[data-pdf-status] {
+  display: block;
+  font-size: 0.9em;
+  min-height: 1.55em;
+}
+
+[data-resume-pdf][aria-busy="true"] {
+  cursor: progress;
+}
+
+@media print {
+  .pdf {
+    display: none;
+  }
+}
