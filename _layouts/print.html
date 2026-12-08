@@ -1,6 +1,7 @@
 ---
 #Add "layout: compress" here to compress the html code
 ---
+{% assign cv_theme = page.cv_theme | default: site.cv_theme %}
 
 <!DOCTYPE html>
 <!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
@@ -9,12 +10,12 @@
 <html lang="en">
   <!--<![endif]-->
   {% include head.html %}
-  <body class="print-page theme-{{ site.cv_theme | default: 'classic' }}">
+  <body class="print-page theme-{{ cv_theme | default: 'classic' }}">
     <div class="wrapper">
-      {% if site.cv_theme == 'ats' %}
+      {% if cv_theme == 'ats' %}
       {% include ats-header.html %}
       <main class="main-wrapper">{{ content }}</main>
-      {% elsif site.cv_theme == 'editorial' %}
+      {% elsif cv_theme == 'editorial' %}
       {% include profile-header.html %}
 
       <div class="resume-grid">

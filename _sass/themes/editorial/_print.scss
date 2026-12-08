@@ -1,7 +1,171 @@
 @media print {
+  // Compact print layout: keeps the whole CV on two A4 pages.
   @page {
     size: A4;
     margin: 0;
+  }
+
+  html,
+  body {
+    font-size: 9.2px;
+    line-height: 1.38;
+  }
+
+  .wrapper {
+    background: linear-gradient(90deg, $paper 0 4%, $rail 4% 34%, $paper 34% 100%);
+  }
+
+  .profile-header {
+    grid-template-columns: 4% 30% 66%;
+    min-height: 0;
+    margin-top: 0;
+    box-shadow: none;
+  }
+
+  .portrait-panel {
+    padding: 14px 16px;
+  }
+
+  .portrait-frame {
+    width: 104px;
+    height: 104px;
+    padding: 4px;
+
+    &::after {
+      inset: 4px;
+    }
+  }
+
+  .identity-panel {
+    padding: 16px 34px 14px 20px;
+  }
+
+  .name {
+    margin-bottom: 5px;
+    font-size: 26px;
+  }
+
+  .tagline {
+    margin-bottom: 9px;
+    font-size: 9px;
+  }
+
+  .profile-summary {
+    font-size: 9px;
+    line-height: 1.42;
+
+    p {
+      margin-bottom: 5px;
+    }
+  }
+
+  .sidebar-wrapper {
+    padding: 4px 0 14px;
+
+    .container-block,
+    .skills-section {
+      padding: 9px 18px;
+    }
+
+    .container-block-title,
+    .section-title {
+      margin-bottom: 7px;
+      font-size: 9px;
+    }
+
+    .contact-list li {
+      min-height: 0;
+      margin-bottom: 5px;
+      padding-left: 20px;
+      font-size: 8.4px;
+
+      .fas,
+      .fab,
+      .far {
+        top: 1px;
+        font-size: 10px;
+      }
+    }
+
+    .degree,
+    .level-title,
+    .interests-list li {
+      font-size: 8.4px;
+    }
+
+    .skills-section .item,
+    .interests-list li {
+      margin-bottom: 4px;
+    }
+
+    .item {
+      margin-bottom: 7px;
+    }
+
+    .meta,
+    .time,
+    .lang-desc {
+      font-size: 8px;
+    }
+  }
+
+  .main-wrapper {
+    padding: 18px 28px 20px 24px;
+
+    .section {
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      margin-bottom: 9px;
+      font-size: 10px;
+    }
+
+    .item {
+      margin-bottom: 10px;
+      padding-left: 14px;
+    }
+
+    .job-title,
+    .degree,
+    .cert-title,
+    .project-title,
+    .publication-title {
+      font-size: 9.6px;
+    }
+
+    .time,
+    .cert-url {
+      font-size: 8px;
+    }
+
+    .company,
+    .university,
+    .cert-org {
+      margin-bottom: 4px;
+      font-size: 8.6px;
+    }
+
+    .details,
+    .summary,
+    .intro,
+    .publication-authors {
+      font-size: 8.6px;
+    }
+
+    .details p,
+    .intro p {
+      margin-bottom: 4px;
+    }
+
+    .details ul {
+      margin-top: 4px;
+      padding-left: 14px;
+    }
+
+    .details li {
+      margin-bottom: 2px;
+    }
   }
 
   html,

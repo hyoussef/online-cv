@@ -1,15 +1,26 @@
 @media print {
+  // Tuned so the whole CV lands on exactly two A4 pages.
   @page {
     size: 210mm 297mm;
-    margin: 10mm 12mm;
+    margin: 9mm 12mm 12mm;
+
+    @bottom-center {
+      content: "Houssem YOUSSEF  |  Page " counter(page) " of " counter(pages);
+      color: #52606d;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7.5pt;
+    }
   }
 
+  html,
   body,
   .print-page {
     padding: 0;
     background: #fff;
     font-size: 8.5pt;
-    line-height: 1.22;
+    line-height: 1.25;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .wrapper,
@@ -18,21 +29,52 @@
     max-width: none;
     margin: 0;
     padding: 0;
+    border-top: 0;
     box-shadow: none;
   }
 
-  .section {
-    margin-bottom: 7px;
-  }
-
-  .ats-header,
-  .section-title {
+  .ats-header {
+    padding-bottom: 8px;
+    border-bottom: 2px solid $ats-accent;
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
-  .item {
+  .ats-name {
+    font-size: 23pt;
+  }
+
+  .ats-title {
+    margin: 3px 0 5px;
+    font-size: 11pt;
+  }
+
+  .ats-contact {
+    font-size: 8.5pt;
+  }
+
+  .main-wrapper {
+    padding-top: 8px;
+  }
+
+  .section {
+    margin-bottom: 8px;
+  }
+
+  .section-title {
     margin-bottom: 5px;
+    padding-bottom: 2px;
+    font-size: 9.5pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 3px;
+  }
+
+  .item {
+    margin-bottom: 6px;
   }
 
   .experiences-section .item,
@@ -41,54 +83,59 @@
     page-break-inside: auto;
   }
 
+  .meta {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
   .details li,
-  .educations-section .item {
+  .educations-section .item,
+  .certifications-section .item {
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
-  .main-wrapper {
-    padding-top: 9px;
-  }
-
-  .section-title {
-    margin-bottom: 4px;
-    padding-bottom: 2px;
-  }
-
-  .ats-header {
-    padding-bottom: 9px;
-  }
-
-  .ats-name {
-    font-size: 22pt;
-  }
-
-  .ats-title {
-    margin: 3px 0 6px;
-    font-size: 11.5pt;
-  }
-
-  p {
-    margin-bottom: 4px;
-  }
-
-  .details ul {
-    margin-top: 3px;
-  }
-
+  .details p,
   .details li {
-    margin-bottom: 2px;
+    orphans: 2;
+    widows: 2;
+  }
+
+  .job-title,
+  .degree,
+  .cert-title,
+  .project-title {
+    font-size: 9.3pt;
+  }
+
+  .time,
+  .company,
+  .university,
+  .cert-org {
+    font-size: 8.5pt;
   }
 
   .company,
   .university,
   .cert-org {
-    margin: 1px 0 3px;
+    margin: 0 0 2px;
+  }
+
+  .details ul {
+    margin-top: 2px;
+    padding-left: 15px;
+  }
+
+  .details li {
+    margin-bottom: 1.5px;
+  }
+
+  .level-title {
+    font-size: 8.5pt;
   }
 
   .skills-section .item {
-    margin-bottom: 2px;
+    margin-bottom: 1.5px;
   }
 
   .footer {

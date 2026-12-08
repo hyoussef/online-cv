@@ -1,6 +1,7 @@
+{% assign cv_theme = page.cv_theme | default: site.cv_theme %}
 {% assign sidebar = site.data.data.sidebar %}
 <div class="sidebar-wrapper">
-  {% unless site.cv_theme == 'editorial' %}
+  {% unless cv_theme == 'editorial' %}
   <div class="profile-container">
     {% if sidebar.avatar %}
     <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="profile picture" />
@@ -24,7 +25,7 @@
 
   {% include language.html %}
 
-  {% if site.cv_theme == 'editorial' %}
+  {% if cv_theme == 'editorial' %}
   {% include skills.html %}
   {% endif %}
 

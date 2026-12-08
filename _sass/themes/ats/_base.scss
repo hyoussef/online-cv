@@ -1,7 +1,11 @@
-$ats-ink: #1f2933;
+/* ======= ATS-friendly CV =======
+   Single column, real text, standard section headings, no icons or images,
+   so parsers read the document in the same order a human does. */
+$ats-ink: #1b2733;
 $ats-muted: #52606d;
-$ats-rule: #cbd2d9;
-$ats-accent: #173f5f;
+$ats-rule: #d3dbe3;
+$ats-accent: #15416b;
+$ats-accent-soft: #e8eff6;
 
 * {
   box-sizing: border-box;
@@ -10,16 +14,22 @@ $ats-accent: #173f5f;
 body {
   margin: 0;
   padding: 32px;
-  background: #eef1f4;
+  background: #e9edf1;
   color: $ats-ink;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 10.5pt;
-  line-height: 1.45;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
   color: $ats-accent;
   text-decoration: none;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
 }
 
 p {
@@ -30,54 +40,70 @@ p {
   width: 210mm;
   max-width: 100%;
   margin: 0 auto;
-  padding: 16mm 17mm;
+  padding: 14mm 17mm 16mm;
   background: #fff;
-  box-shadow: 0 4px 20px rgba(31, 41, 51, 0.12);
+  border-top: 8px solid $ats-accent;
+  box-shadow: 0 6px 28px rgba(27, 39, 51, 0.14);
 }
 
+/* ---- Header ---- */
 .ats-header {
-  padding-bottom: 14px;
-  border-bottom: 2px solid $ats-accent;
+  padding-bottom: 12px;
+  border-bottom: 1px solid $ats-rule;
 }
 
 .ats-name {
   margin: 0;
-  color: $ats-ink;
-  font-size: 25pt;
-  line-height: 1.1;
+  color: $ats-accent;
+  font-size: 27pt;
+  font-weight: 800;
+  line-height: 1.08;
   text-transform: uppercase;
 }
 
 .ats-title {
-  margin: 5px 0 10px;
-  color: $ats-accent;
-  font-size: 13pt;
-  font-weight: 700;
+  margin: 6px 0 10px;
+  color: $ats-ink;
+  font-size: 12.5pt;
+  font-weight: 600;
 }
 
 .ats-contact {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
+  gap: 3px 0;
+  margin: 0;
   color: $ats-muted;
   font-size: 9.5pt;
   font-style: normal;
+
+  > * + *::before {
+    margin: 0 9px;
+    color: $ats-rule;
+    content: "|";
+  }
 }
 
+/* ---- Sections ---- */
 .main-wrapper {
-  padding-top: 18px;
+  padding-top: 16px;
 }
 
 .section {
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .section-title {
   margin: 0 0 9px;
   padding-bottom: 4px;
   border-bottom: 1px solid $ats-rule;
+  // Short accent segment drawn over the hairline rule.
+  background: linear-gradient($ats-accent, $ats-accent) left bottom / 38px 3px no-repeat;
+  background-origin: border-box;
   color: $ats-accent;
-  font-size: 12pt;
+  font-size: 11pt;
+  font-weight: 800;
+  // No letter-spacing: parsers split spaced capitals into single letters.
   line-height: 1.25;
   text-transform: uppercase;
 
@@ -93,9 +119,17 @@ p {
   color: $ats-ink;
 }
 
+.summary p:last-child {
+  margin-bottom: 0;
+}
+
 .item {
-  margin-bottom: 14px;
+  margin-bottom: 13px;
   break-inside: avoid;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
 }
 
 .upper-row,
@@ -118,41 +152,65 @@ p {
 
 .time {
   flex: 0 0 auto;
-  color: $ats-muted;
+  color: $ats-accent;
   font-size: 9.5pt;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .company,
 .university,
 .cert-org {
-  margin: 2px 0 6px;
+  margin: 1px 0 5px;
   color: $ats-muted;
   font-size: 9.5pt;
-  font-style: italic;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.cert-url {
+  font-size: 9pt;
 }
 
 .details ul {
-  margin: 6px 0 0;
-  padding-left: 20px;
+  margin: 5px 0 0;
+  padding-left: 18px;
+
+  li::marker {
+    color: $ats-accent;
+  }
 }
 
 .details li {
-  margin-bottom: 4px;
+  margin-bottom: 3px;
+}
+
+.details p:last-child {
+  margin-bottom: 0;
 }
 
 .projects-section .item {
   break-inside: auto;
 }
 
+.projects-section .project-title a {
+  color: inherit;
+}
+
+/* ---- Skills: bold label followed by its keywords ---- */
 .skills-section .item {
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 }
 
 .level-title {
   margin: 0;
   font-size: 10pt;
   font-weight: 400;
+
+  strong {
+    color: $ats-accent;
+    font-weight: 700;
+  }
 }
 
 .ats-languages-section p {

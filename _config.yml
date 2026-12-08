@@ -36,3 +36,10 @@ compress_html: # - http://jch.penibelst.de/
 port: 4000
 host: 0.0.0.0
 safe: false
+
+exclude:
+  - node_modules
+  - package.json
+  - package-lock.json
+  - scripts
+  - tests

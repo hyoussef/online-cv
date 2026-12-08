@@ -6,8 +6,20 @@
 
   .wrapper {
     width: 100%;
-    padding: 28px 22px;
+    padding: 24px 20px 32px;
     box-shadow: none;
+  }
+
+  .ats-name {
+    font-size: 22pt;
+  }
+
+  .ats-contact {
+    flex-direction: column;
+
+    > * + *::before {
+      display: none;
+    }
   }
 
   .upper-row,
@@ -18,5 +30,6 @@
   .time {
     display: block;
     margin-top: 2px;
+    white-space: normal;
   }
 }

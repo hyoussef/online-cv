@@ -1,7 +1,8 @@
+{% assign cv_theme = page.cv_theme | default: site.cv_theme %}
 {% assign skills = site.data.data.skills %} {% if skills %}
 <section class="skills-section section">
   <h2 class="section-title">
-    {% unless site.cv_theme == 'ats' %}
+    {% unless cv_theme == 'ats' %}
     <span class="fa-stack fa-xs">
       <i class="fas fa-circle fa-stack-2x"></i>
       <i class="fas fa-wrench fa-stack-1x fa-inverse"></i>
@@ -13,7 +14,12 @@
   <div >
     {% for skill in skills.toolset %}
     <div class="item">
+      {% assign skill_parts = skill.name | split: ": " %}
+      {% if cv_theme == 'ats' and skill_parts.size > 1 %}
+      <p class="level-title"><strong>{{ skill_parts[0] }}:</strong> {{ skill.name | remove_first: skill_parts[0] | remove_first: ": " }}</p>
+      {% else %}
       <p class="level-title">{{ skill.name }}</p>
+      {% endif %}
      <!--  <! //
       {% assign skill_level = 'width: ' | append: skill.level %}
       <div class="level-bar">
