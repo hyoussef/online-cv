@@ -1,6 +1,7 @@
+{% assign cv_theme = page.cv_theme | default: site.cv_theme %}
 {% assign education = site.data.data.education %}
 {% if education %}
-  {% if site.data.data.sidebar.education %}
+  {% if site.data.data.sidebar.education and cv_theme != 'ats' %}
   <div class="education-container container-block">
 
     <h2 class="container-block-title">
@@ -20,7 +21,7 @@
   <section class="section educations-section">
 
     <h2 class="section-title">
-      {% unless site.cv_theme == 'ats' %}
+      {% unless cv_theme == 'ats' %}
       <span class="fa-stack fa-xs">
         <i class="fas fa-circle fa-stack-2x"></i>
         <i class="fas fa-graduation-cap fa-stack-1x fa-inverse"></i>
@@ -42,7 +43,7 @@
         <div class="university">{{ graduation.university }}</div>
       </div><!--//meta-->
 
-      {% if graduation.details %}
+      {% if graduation.details and cv_theme != 'ats' %}
       <div class="details">
         {{ graduation.details | markdownify }}
       </div><!--//details-->

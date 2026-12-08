@@ -1,9 +1,10 @@
+{% assign cv_theme = page.cv_theme | default: site.cv_theme %}
 {% assign projects = site.data.data.projects %}
 {% if projects %}
 <section class="section projects-section">
 
   <h2 class="section-title">
-    {% unless site.cv_theme == 'ats' %}
+    {% unless cv_theme == 'ats' %}
     <span class="fa-stack fa-xs">
       <i class="fas fa-circle fa-stack-2x"></i>
       <i class="fas fa-archive fa-stack-1x fa-inverse"></i>

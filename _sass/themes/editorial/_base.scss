@@ -335,7 +335,8 @@ p {
     position: relative;
     margin: 0 0 28px;
     padding-left: 24px;
-    border-left: 2px solid $line;
+    // Transparent border keeps the content offset; the rail itself is ::after so it can start under the ring.
+    border-left: 2px solid transparent;
 
     &::before {
       position: absolute;
@@ -346,6 +347,16 @@ p {
       background: $paper;
       border: 2px solid $accent;
       border-radius: 50%;
+      content: "";
+    }
+
+    &::after {
+      position: absolute;
+      top: 11px;
+      bottom: 0;
+      left: -2px;
+      width: 2px;
+      background: $line;
       content: "";
     }
 
