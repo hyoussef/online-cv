@@ -9,5 +9,8 @@
     <span>Paris, France</span>
     <a href="https://linkedin.com/in/{{ sidebar.linkedin }}">linkedin.com/in/{{ sidebar.linkedin }}</a>
     <a href="https://github.com/{{ sidebar.github }}">github.com/{{ sidebar.github }}</a>
+    {% if sidebar.pdf %}
+    <span class="pdf">{% include resume-pdf-link.html url='/ats' label='ATS PDF' filename='hyoussef-online-cv-ats.pdf' %}</span>
+    {% endif %}
   </address>
 </header>

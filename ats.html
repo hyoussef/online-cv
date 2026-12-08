@@ -1,0 +1,16 @@
+---
+layout: default
+permalink: /ats
+cv_theme: ats
+---
+{% assign cv_theme = page.cv_theme | default: site.cv_theme %}
+
+{% include career-profile.html %}
+{% include skills.html %}
+{% include experiences.html %}
+{% include certifications.html %}
+{% include projects.html %}
+{% include oss-contributions.html %}
+{% include publications.html %}
+{% include education.html %}
+{% include ats-languages.html %}
