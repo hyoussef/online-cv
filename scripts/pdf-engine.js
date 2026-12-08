@@ -12,6 +12,14 @@ function getPdfColor(cssColor) {
   return `#${components.slice(0, 3).map(value => Number(value).toString(16).padStart(2, "0")).join("")}`;
 }
 
+/** Flattens a translucent CSS colour onto an opaque background, because the PDF has no alpha for lines. */
+function blendOver(cssColor, backgroundHex) {
+  const [red, green, blue, alpha = 1] = cssColor.match(/[\d.]+/g).map(Number);
+  const background = [1, 3, 5].map(offset => parseInt(backgroundHex.slice(offset, offset + 2), 16));
+  return `#${[red, green, blue].map((value, index) =>
+    Math.round(value * alpha + background[index] * (1 - alpha)).toString(16).padStart(2, "0")).join("")}`;
+}
+
 async function createPortraitImage(image, accent) {
   await image.decode();
   const style = image.ownerDocument.defaultView.getComputedStyle(image);
@@ -159,6 +167,9 @@ function convertResumeElement(element, portrait, accent, icons = new Map()) {
     if (editorial && original.matches(".sidebar-wrapper .item, .contact-list li, .interests-list li")) margin[3] = 7;
     if (editorial && original.matches(".container-block-title, .sidebar-wrapper .section-title")) margin[3] = 8;
     if (editorial && original.matches(".main-wrapper .section-title")) margin[3] = 4;
+    if (editorial && original.matches(".name")) margin[3] = 5;
+    if (editorial && original.matches(".tagline")) margin[3] = 10;
+    if (editorial && original.matches(".profile-summary p")) margin[3] = 4;
     if (editorial && original.matches(".main-wrapper .item")) {
       margin[0] = 0;
       margin[3] = 4;
@@ -221,6 +232,14 @@ function convertResumeElement(element, portrait, accent, icons = new Map()) {
       // Character spacing splits words into single letters for text extraction, so the ATS theme skips it.
       if (node.matches(".name")) ret.characterSpacing = 1.5;
       if (node.matches(".tagline")) { ret.characterSpacing = 1; ret.bold = true; }
+      if (editorial && node.matches(".name")) ret.bold = true;
+      if (editorial && node.matches(".tagline")) {
+        // The web page ends the tagline with a short rule; draw it beside the text.
+        const margin = takeMargin(ret);
+        const rule = { type: "line", x1: 0, y1: 5, x2: 36, y2: 5, lineWidth: 0.8, lineColor: accent };
+        return { columns: [{ ...ret, width: "auto" }, { width: 36, canvas: [rule], margin: [0, 0, 0, 0] }],
+          columnGap: 10, margin, nodeName: ret.nodeName };
+      }
       if (node.matches(".ats-title")) ret.bold = true;
       if (node.matches(".job-title, .degree, .cert-title")) ret.fontSize = editorial ? 10 : 9.5;
       if (node.matches(".time")) { ret.color = accent; ret.bold = true; }
@@ -270,6 +289,34 @@ function convertResumeElement(element, portrait, accent, icons = new Map()) {
   });
 }
 
+/** Lays the content out once in a throwaway PDF to learn its height, since pdfmake cannot centre vertically. */
+async function measureHeight(content, width, defaultStyle) {
+  let height;
+  await pdfMake.createPdf({
+    pageSize: { width, height: 5000 },
+    pageMargins: [0, 0, 0, 0],
+    defaultStyle,
+    content: [...content, { text: " ", id: "measure-end" }],
+    pageBreakBefore(node) {
+      if (node.id === "measure-end") height = node.startPosition.top;
+      return false;
+    }
+  }).getBuffer();
+  if (height === undefined) throw new Error("The header height could not be measured.");
+  return height;
+}
+
+/** Soft cast shadow under the header, drawn as translucent strips that overlap the next block. */
+function createHeaderShadow(width, ink) {
+  const strips = 6;
+  return {
+    margin: [0, 0, 0, -strips],
+    canvas: Array.from({ length: strips }, (_, index) => ({
+      type: "rect", x: 0, y: index, w: width, h: 1, color: ink, fillOpacity: 0.12 * (1 - index / strips)
+    }))
+  };
+}
+
 /** Builds the PDF layout from the selected theme's rendered resume. */
 export async function buildResumePdfDefinition(document) {
   await document.fonts.ready;
@@ -288,6 +335,7 @@ export async function buildResumePdfDefinition(document) {
   const icons = sidebar ? await createContactIcons(sidebar) : new Map();
   const content = [];
   const mainStyle = view.getComputedStyle(main);
+  const defaultStyle = { font: "Roboto", fontSize: 8.5, lineHeight: 1.1, color: getPdfColor(mainStyle.color) };
   let background;
 
   if (editorial) {
@@ -296,24 +344,34 @@ export async function buildResumePdfDefinition(document) {
     const headerColor = getPdfColor(view.getComputedStyle(header).backgroundColor);
     const sidebarColor = getPdfColor(view.getComputedStyle(sidebar).backgroundColor);
     const paperColor = getPdfColor(mainStyle.backgroundColor);
+    const pageWidth = 595.28;
+    const identityMargin = [10, 10, 22, 10];
+    const identityStack = convertResumeElement(identity, portrait, accent);
+    const identityHeight = await measureHeight(identityStack, pageWidth * 0.66 - identityMargin[0] - identityMargin[2], defaultStyle)
+      + identityMargin[1] + identityMargin[3];
+    const portraitSize = 88;
+    const portraitMargin = Math.max(0, (identityHeight - portraitSize) / 2);
+    const ink = getPdfColor(view.getComputedStyle(identity.querySelector(".tagline")).color);
     content.push({
       unbreakable: true,
       table: {
         widths: ["4%", "30%", "66%"],
         body: [[
           { text: "", fillColor: headerColor },
-          { stack: portrait ? [{ image: portrait, fit: [88, 88], alignment: "center" }] : [],
-            margin: [12, 14, 12, 14], fillColor: headerColor },
-          { stack: convertResumeElement(identity, portrait, accent),
-            margin: [10, 10, 22, 10], fillColor: headerColor }
+          { stack: portrait ? [{ image: portrait, fit: [portraitSize, portraitSize], alignment: "center" }] : [],
+            margin: [12, portraitMargin, 12, portraitMargin], fillColor: headerColor },
+          { stack: identityStack, margin: identityMargin, fillColor: headerColor }
         ]]
       },
       layout: {
-        hLineWidth: () => 0, vLineWidth: () => 0,
+        hLineWidth: index => index === 0 ? 0.8 : 0.6,
+        hLineColor: index => index === 0 ? "#ffffff" : blendOver(view.getComputedStyle(header).borderBottomColor, headerColor),
+        vLineWidth: () => 0,
         paddingLeft: () => 0, paddingRight: () => 0,
         paddingTop: () => 0, paddingBottom: () => 0
       }
     });
+    content.push(createHeaderShadow(pageWidth, ink));
     content.push({ columns: [
       { width: "4%", text: "" },
       { width: "30%", stack: convertResumeElement(sidebar, portrait, accent, icons), margin: [0, 12, 0, 0] },
@@ -346,7 +404,7 @@ export async function buildResumePdfDefinition(document) {
     info: { title: document.title, author: name, subject: "Professional resume" },
     pageSize: "A4",
     pageMargins: editorial ? [0, 16, 0, 16] : [24, 24, 24, 24],
-    defaultStyle: { font: "Roboto", fontSize: 8.5, lineHeight: 1.1, color: getPdfColor(mainStyle.color) },
+    defaultStyle,
     content,
     background,
     compress: true,
